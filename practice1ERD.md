@@ -1,4 +1,4 @@
-```Mermaid
+```mermaid
 erDiagram
     CUSTOMER ||--o{ SALE : "1..*"
     CUSTOMER {
