@@ -93,4 +93,4 @@ erDiagram
         int ManufacturerID FK
         int Shipping
     }
-    ```
+```
